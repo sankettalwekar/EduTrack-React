@@ -6,7 +6,7 @@ function DisplayStudent() {
   const [student, setStudent] = useState([])
 
   async function fetchData() {
-    const res = await axios.get('http://localhost:8000/student')
+    const res = await axios.get('https://caebee905c8954b44aaa.free.beeceptor.com/api/users/')
     setStudent(res.data)
   }
 
@@ -14,7 +14,7 @@ function DisplayStudent() {
 
   async function deleteData(id) {
     if (window.confirm('Are you sure you want to delete this student?')) {
-      await axios.delete(`http://localhost:8000/student/${id}/`)
+      await axios.delete(`https://caebee905c8954b44aaa.free.beeceptor.com/api/users/${id}/`)
       alert('Deleted successfully!')
       await fetchData()
     }
@@ -80,6 +80,7 @@ function DisplayStudent() {
     border: 'none',
     color: '#fff',
     transition: 'all 0.25s ease',
+    textDecoration: 'none'
   }
 
   const updateBtn = {

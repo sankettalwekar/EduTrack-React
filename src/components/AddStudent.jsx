@@ -8,7 +8,7 @@ function AddStudent() {
 
   async function saveData(data) {
     try {
-      const res = await axios.post('http://localhost:8000/student', data)
+      const res = await axios.post('https://caebee905c8954b44aaa.free.beeceptor.com/api/users/', data)
       alert('Successfully added!')
       console.log('res-->', res)
       nav('/student/display')
